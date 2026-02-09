@@ -1,0 +1,29 @@
+let people=[
+    {
+        name:"shifan",
+        age:23,
+        place:{
+            city:"valanchery",
+            country:"india"
+        }
+    },
+    {
+        name:"abhin",
+        age:21,
+        place:{
+            city:"kalpatta",
+            country:"india"
+        }
+    },
+    {
+        name:"mohathis",
+        age:23,
+        place:{
+            city:"edappal",
+            country:"india"
+        }
+    }
+]
+
+console.log(people[0])
+console.log(people)
